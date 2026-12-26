@@ -1,0 +1,13 @@
+class Solution {
+    public int minimumPushes(String word) {
+        int n = word.length();
+        int totalPushes = 0;
+        
+        for (int i = 0; i < n; i++) {
+            // Each group of 8 letters costs (i / 8 + 1) pushes
+            totalPushes += (i / 8) + 1;
+        }
+        
+        return totalPushes;
+    }
+}
